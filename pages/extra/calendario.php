@@ -1,5 +1,5 @@
-<div class="ml-374 py-46">  
-    <div class="max-w-md mx-auto p-6 bg-white rounded-xl shadow-2xl">
+<div class="">  
+    <div class="max-w-md mx-auto bg-white rounded-xl shadow-2xl">
     <div class="flex justify-between items-center mb-6">
         <button class="p-2 text-gray-500 hover:bg-gray-100 rounded-full transition">&lt;</button>
         <h2 class="text-xl font-bold text-gray-800">Outubro 2025</h2>

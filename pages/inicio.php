@@ -69,7 +69,7 @@ $total_professores = $totalizadores["total_professores"];
     </div>
 </div>
 <!-- Grafico Pizza inicio -->
-<div class="flex w-full" style="height: 700px;">
+<div class="flex w-full" style="height: 600px;">
     
     <div class="bg-white w-[610px] py-9 px-13 font-[Poppins] text-lg flex flex-col"> 
         
@@ -101,19 +101,36 @@ $aniver = $aniversariantes['total_aniversariantes'];
 
 ?>
     <!-- Bloco vermelho -->
-    <div class="bg-red-500 flex-1" > 
-        <div class="h-[350px] w-full bg-green-500">
+    <div class="flex-1" > 
+        <div class="h-[370px] w-full">
+            <?php
+    
+                include __DIR__ . '/extra/calendario.php';
+            ?>
             
 
         </div>
         <div class="font-[Poppins] text-center py-10 text-3xl font-semibold">
             Aniversariantes do dia
         </div>
-        <div class="bg-green-300 h-[50px] w-full text-center text-2xl">
+        <div class="h-[50px] w-full text-center text-2xl">
              <?php
                 echo $aniver;   
                 ?>
+                
         </div>
+        <div class="h-[50px] w-full" >
+
+        <svg class="fill-[#17A1FA] mx-auto mt-2 " xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cake-icon lucide-cake"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/><path d="M7 4h.01"/><path d="M12 4h.01"/><path d="M17 4h.01"/></svg>
+            <p class="text-center font-[Poppins]">
+                Click aqui para ver
+            </p>
+            
+
+        </div>
+
+
+        
 
     </div>
 </div>
