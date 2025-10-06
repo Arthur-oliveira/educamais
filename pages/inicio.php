@@ -102,7 +102,7 @@ $aniver = $aniversariantes['total_aniversariantes'];
 ?>
     <!-- Bloco vermelho -->
     <div class="bg-red-500 flex-1" > 
-        <div class="h-[350px] w-full bg-blue-500">
+        <div class="h-[350px] w-full bg-green-500">
             
 
         </div>
